@@ -48,7 +48,7 @@ This project demonstrates how SQL can be used to extract meaningful insights fro
   FROM international_debt
   LIMIT 10;
   ```
-This query displays the first 10 rows from the **international_debt** table to understand the kind of values present in each column and verify that the dataset has been loaded correctly. It helps us get an initial feel for how users interact with charging stations.
+This query displays the first 10 rows from the **international_debt** table to understand the kind of values present in each column and verify that the dataset has been loaded correctly. 
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
